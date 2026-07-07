@@ -1,0 +1,14 @@
+FastAPI is a modern, high-performance Python web framework for building APIs.
+It is based on standard Python type hints, which enables automatic request
+validation, serialization, and interactive API documentation via OpenAPI.
+
+FastAPI supports asynchronous request handling out of the box using Python's
+async/await syntax, making it well suited for I/O-bound workloads such as
+calling external APIs, querying databases, or performing retrieval-augmented
+generation over a vector store.
+
+Retrieval-Augmented Generation (RAG) combines a retrieval step — finding
+relevant passages from a document corpus — with a generation step, where a
+language model produces an answer grounded in the retrieved context. This
+reduces hallucination compared to relying on a language model's parametric
+knowledge alone, and allows answers to cite their sources.
